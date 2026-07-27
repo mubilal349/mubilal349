@@ -18,35 +18,62 @@
 
 <br/>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:0D1117&height=2&width=100%"/>
+
 ## 💫 About Me
 
-<img align="right" width="330" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+<table width="100%">
+<tr>
+<td width="65%" valign="top">
 
-🎓 **Software Engineering Graduate**
+<br/>
 
-💻 **Passionate Full Stack Developer**
+🎓&nbsp; **Software Engineering Graduate**, obsessed with clean architecture and shipping fast
 
-🌱 **Currently Learning**
-- Next.js · TypeScript · Prisma
-- PostgreSQL · Docker · Redis
-- AI Integration
+💻&nbsp; **Full Stack Developer** turning ideas into polished, production-ready products
 
-🚀 **Currently Building**
-- 🤖 AI Customer Support Platform
-- 🛒 SaaS Applications
-- ⚡ Modern Full Stack Projects
+🧠&nbsp; **AI Enthusiast** — weaving LLMs and automation into everyday apps
 
-🎯 **2026 Goals**
-- [ ] Master Full Stack Development
-- [ ] Learn Cloud Deployment
-- [ ] Build a Production-Level SaaS
-- [ ] Contribute to Open Source
+<br/>
 
-📫 **Reach Me:** mubilal349@gmail.com
+```yaml
+Bilal:
+  role: "Full Stack Developer & AI Enthusiast"
+  location: "Pakistan 🇵🇰"
+  currently_learning: ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "Docker", "Redis"]
+  currently_building: ["AI Customer Support Platform", "SaaS Apps", "Full Stack Projects"]
+  ask_me_about: ["React", "Node.js", "System Design", "AI Integration"]
+  fun_fact: "I turn ideas into beautiful, scalable applications ✨"
+  reach_me: "mubilal349@gmail.com"
+```
 
-⚡ **Fun Fact:** I enjoy transforming ideas into beautiful, scalable applications.
+</td>
+<td width="35%" valign="top" align="center">
 
-<br clear="right"/>
+<img width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/🎯_Focus-Full%20Stack%20Dev-6C63FF?style=for-the-badge&labelColor=181717"/>
+<br/>
+<img src="https://img.shields.io/badge/🤖_Exploring-AI%20Integration-00D4FF?style=for-the-badge&labelColor=181717"/>
+<br/>
+<img src="https://img.shields.io/badge/📍_Based_in-Pakistan-6C63FF?style=for-the-badge&labelColor=181717"/>
+
+</td>
+</tr>
+</table>
+
+### 🎯 2026 Roadmap
+
+| Goal | Status |
+|:--|:--:|
+| 🚀 Master Full Stack Development | ▰▰▰▰▰▰▰▰▱▱ 80% |
+| ☁️ Learn Cloud Deployment | ▰▰▰▰▰▰▱▱▱▱ 60% |
+| 🏗️ Build a Production-Level SaaS | ▰▰▰▰▰▱▱▱▱▱ 50% |
+| 🌍 Contribute to Open Source | ▰▰▰▱▱▱▱▱▱▱ 30% |
+
+<br/>
 
 ---
 
@@ -66,31 +93,69 @@
 
 ---
 
-## 💻 Tech Stack
+## 💻 Developer Skills
 
-**🌐 Frontend**
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,vite"/>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:6C63FF,100:00D4FF&height=60&section=header&text=Tech%20Arsenal&fontSize=26&fontColor=ffffff&fontAlign=50&animation=twinkling"/>
+</div>
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+### 🌐 Frontend
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,vite&perline=5"/>
 </p>
 
-**⚙ Backend**
-<p align="center">
-<img src="https://skillicons.dev/icons?i=nodejs,express,prisma"/>
+### ⚙️ Backend
+<p align="left">
+<img src="https://skillicons.dev/icons?i=nodejs,express,prisma&perline=5"/>
 </p>
 
-**🗄 Database**
-<p align="center">
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,redis"/>
+### 🗄️ Database
+<p align="left">
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,redis&perline=5"/>
 </p>
 
-**☁ Cloud & Deployment**
-<p align="center">
-<img src="https://skillicons.dev/icons?i=vercel,netlify,docker,github,githubactions"/>
+</td>
+<td width="50%" valign="top">
+
+### ☁️ Cloud & DevOps
+<p align="left">
+<img src="https://skillicons.dev/icons?i=vercel,netlify,docker,githubactions,github&perline=5"/>
 </p>
 
-**🛠 Tools**
+### 🛠️ Tools & Design
+<p align="left">
+<img src="https://skillicons.dev/icons?i=vscode,git,figma,postman,npm&perline=5"/>
+</p>
+
+### 🤖 AI & APIs
+<p align="left">
+<img src="https://skillicons.dev/icons?i=openai,py&perline=5"/>
+</p>
+
+</td>
+</tr>
+</table>
+
+### 📊 Proficiency Breakdown
+
 <p align="center">
-<img src="https://skillicons.dev/icons?i=vscode,git,github,figma,postman,npm"/>
+
+<img src="https://img.shields.io/badge/JavaScript-90%25-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/TypeScript-85%25-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-88%25-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+<br/>
+<img src="https://img.shields.io/badge/Next.js-85%25-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Node.js-82%25-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-78%25-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<br/>
+<img src="https://img.shields.io/badge/Docker-70%25-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Prisma-75%25-2D3748?style=for-the-badge&logo=prisma&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenAI-72%25-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+
 </p>
 
 ---
