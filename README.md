@@ -31,7 +31,7 @@
 <td width="58%" valign="top">
 
 ```bash
-$ whoami
+$ Who Am I
 
 > Muhammad Bilal
 > Full Stack Developer · AI Enthusiast
