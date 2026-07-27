@@ -20,58 +20,65 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:0D1117&height=2&width=100%"/>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:0D1117&height=2&width=100%"/>
+
 ## 💫 About Me
+
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:6C63FF,100:00D4FF&height=55&section=header&text=whoami&fontSize=22&fontColor=ffffff&fontAlign=50&animation=twinkling"/>
 
 <table width="100%">
 <tr>
-<td width="65%" valign="top">
+<td width="58%" valign="top">
 
-<br/>
+```bash
+$ whoami
 
-🎓&nbsp; **Software Engineering Graduate**, obsessed with clean architecture and shipping fast
+> Muhammad Bilal
+> Full Stack Developer · AI Enthusiast
+> Based in Pakistan 🇵🇰
 
-💻&nbsp; **Full Stack Developer** turning ideas into polished, production-ready products
+$ cat mission.txt
 
-🧠&nbsp; **AI Enthusiast** — weaving LLMs and automation into everyday apps
+> Turning ideas into scalable, production-grade
+> products — one clean commit at a time.
 
-<br/>
+$ ./currently.sh
 
-```yaml
-Bilal:
-  role: "Full Stack Developer & AI Enthusiast"
-  location: "Pakistan 🇵🇰"
-  currently_learning: ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "Docker", "Redis"]
-  currently_building: ["AI Customer Support Platform", "SaaS Apps", "Full Stack Projects"]
-  ask_me_about: ["React", "Node.js", "System Design", "AI Integration"]
-  fun_fact: "I turn ideas into beautiful, scalable applications ✨"
-  reach_me: "mubilal349@gmail.com"
+▸ Learning     : Next.js, TypeScript, Prisma, Docker
+▸ Building     : AI Customer Support Platform, SaaS Apps
+▸ Ask me about : React, Node.js, System Design, AI
+
+$ echo $CONTACT
+> mubilal349@gmail.com
 ```
 
 </td>
-<td width="35%" valign="top" align="center">
+<td width="42%" valign="top" align="center">
 
-<img width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+<img width="260" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/🎯_Focus-Full%20Stack%20Dev-6C63FF?style=for-the-badge&labelColor=181717"/>
+<img src="https://img.shields.io/badge/🎓_Graduate-Software%20Engineering-6C63FF?style=for-the-badge&labelColor=0D1117"/>
 <br/>
-<img src="https://img.shields.io/badge/🤖_Exploring-AI%20Integration-00D4FF?style=for-the-badge&labelColor=181717"/>
+<img src="https://img.shields.io/badge/🤖_Focus-AI%20Integration-00D4FF?style=for-the-badge&labelColor=0D1117"/>
 <br/>
-<img src="https://img.shields.io/badge/📍_Based_in-Pakistan-6C63FF?style=for-the-badge&labelColor=181717"/>
+<img src="https://img.shields.io/badge/⚡_Status-Open%20to%20Work-6C63FF?style=for-the-badge&labelColor=0D1117"/>
 
 </td>
 </tr>
 </table>
 
+<br/>
+
 ### 🎯 2026 Roadmap
 
-| Goal | Status |
-|:--|:--:|
-| 🚀 Master Full Stack Development | ▰▰▰▰▰▰▰▰▱▱ 80% |
-| ☁️ Learn Cloud Deployment | ▰▰▰▰▰▰▱▱▱▱ 60% |
-| 🏗️ Build a Production-Level SaaS | ▰▰▰▰▰▱▱▱▱▱ 50% |
-| 🌍 Contribute to Open Source | ▰▰▰▱▱▱▱▱▱▱ 30% |
+<table width="100%">
+<tr><td width="35%">🚀 Master Full Stack Development</td><td width="45%">▰▰▰▰▰▰▰▰▱▱</td><td width="20%" align="right"><b>80%</b></td></tr>
+<tr><td>☁️ Learn Cloud Deployment</td><td>▰▰▰▰▰▰▱▱▱▱</td><td align="right"><b>60%</b></td></tr>
+<tr><td>🏗️ Build a Production-Level SaaS</td><td>▰▰▰▰▰▱▱▱▱▱</td><td align="right"><b>50%</b></td></tr>
+<tr><td>🌍 Contribute to Open Source</td><td>▰▰▰▱▱▱▱▱▱▱</td><td align="right"><b>30%</b></td></tr>
+</table>
 
 <br/>
 
@@ -103,33 +110,76 @@ Bilal:
 <tr>
 <td width="50%" valign="top">
 
-### 🌐 Frontend
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:F7DF1E,100:61DAFB&height=45&section=header&text=Frontend&fontSize=18&fontColor=181717&fontAlign=50"/>
+
 <p align="left">
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,vite&perline=5"/>
 </p>
 
-### ⚙️ Backend
+| Skill | Level |
+|:--|:--|
+| ⚛️ React / Next.js | ▰▰▰▰▰▰▰▰▱▱ 85% |
+| 🟨 JavaScript / TS | ▰▰▰▰▰▰▰▰▰▱ 90% |
+| 🎨 Tailwind CSS | ▰▰▰▰▰▰▰▰▱▱ 85% |
+| 🧱 HTML / CSS | ▰▰▰▰▰▰▰▰▰▱ 92% |
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:339933,100:2D3748&height=45&section=header&text=Backend&fontSize=18&fontColor=ffffff&fontAlign=50"/>
+
 <p align="left">
 <img src="https://skillicons.dev/icons?i=nodejs,express,prisma&perline=5"/>
 </p>
 
-### 🗄️ Database
-<p align="left">
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,redis&perline=5"/>
-</p>
+| Skill | Level |
+|:--|:--|
+| 🟢 Node.js | ▰▰▰▰▰▰▰▰▱▱ 82% |
+| 🚂 Express.js | ▰▰▰▰▰▰▰▰▱▱ 80% |
+| 🔷 Prisma ORM | ▰▰▰▰▰▰▰▱▱▱ 75% |
 
 </td>
 <td width="50%" valign="top">
 
-### ☁️ Cloud & DevOps
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:4169E1,100:00D4FF&height=45&section=header&text=Database&fontSize=18&fontColor=ffffff&fontAlign=50"/>
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,redis&perline=5"/>
+</p>
+
+| Skill | Level |
+|:--|:--|
+| 🐘 PostgreSQL | ▰▰▰▰▰▰▰▰▱▱ 78% |
+| 🍃 MongoDB | ▰▰▰▰▰▰▰▱▱▱ 72% |
+| 🟥 Redis | ▰▰▰▰▰▰▱▱▱▱ 65% |
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:6C63FF,100:00D4FF&height=45&section=header&text=Cloud%20%26%20DevOps&fontSize=18&fontColor=ffffff&fontAlign=50"/>
+
 <p align="left">
 <img src="https://skillicons.dev/icons?i=vercel,netlify,docker,githubactions,github&perline=5"/>
 </p>
+
+| Skill | Level |
+|:--|:--|
+| 🐳 Docker | ▰▰▰▰▰▰▰░░░ 70% |
+| ▲ Vercel / Netlify | ▰▰▰▰▰▰▰▰░░ 80% |
+
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
 ### 🛠️ Tools & Design
 <p align="left">
 <img src="https://skillicons.dev/icons?i=vscode,git,figma,postman,npm&perline=5"/>
 </p>
+
+</td>
+<td width="50%" valign="top">
 
 ### 🤖 AI & APIs
 <p align="left">
@@ -140,7 +190,7 @@ Bilal:
 </tr>
 </table>
 
-### 📊 Proficiency Breakdown
+---
 
 <p align="center">
 
