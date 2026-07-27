@@ -24,14 +24,14 @@
 
 ## 💫 About Me
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:6C63FF,100:00D4FF&height=55&section=header&text=whoami&fontSize=22&fontColor=ffffff&fontAlign=50&animation=twinkling"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2500&pause=600&color=6C63FF&center=true&vCenter=true&width=500&height=60&lines=Who+Am+I+%3F;A+Full+Stack+Developer;An+AI+Enthusiast;A+Problem+Solver+%F0%9F%9A%80" alt="Who Am I Typing SVG"/>
 
 <table width="100%">
 <tr>
 <td width="58%" valign="top">
 
 ```bash
-$ Who Am I
+$ whoami
 
 > Muhammad Bilal
 > Full Stack Developer · AI Enthusiast
@@ -112,58 +112,42 @@ $ echo $CONTACT
 
 <img src="https://capsule-render.vercel.app/api?type=soft&color=0:F7DF1E,100:61DAFB&height=45&section=header&text=Frontend&fontSize=18&fontColor=181717&fontAlign=50"/>
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,vite&perline=5"/>
-</p>
+<p align="left"><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,vite&perline=5"/></p>
 
-| Skill | Level |
-|:--|:--|
-| ⚛️ React / Next.js | ▰▰▰▰▰▰▰▰▱▱ 85% |
-| 🟨 JavaScript / TS | ▰▰▰▰▰▰▰▰▰▱ 90% |
-| 🎨 Tailwind CSS | ▰▰▰▰▰▰▰▰▱▱ 85% |
-| 🧱 HTML / CSS | ▰▰▰▰▰▰▰▰▰▱ 92% |
+⚛️ React / Next.js &nbsp;▰▰▰▰▰▰▰▰▱▱&nbsp; **85%**<br/>
+🟨 JavaScript / TS &nbsp;▰▰▰▰▰▰▰▰▰▱&nbsp; **90%**<br/>
+🎨 Tailwind CSS &nbsp;▰▰▰▰▰▰▰▰▱▱&nbsp; **85%**<br/>
+🧱 HTML / CSS &nbsp;▰▰▰▰▰▰▰▰▰▱&nbsp; **92%**
 
 <br/>
 
 <img src="https://capsule-render.vercel.app/api?type=soft&color=0:339933,100:2D3748&height=45&section=header&text=Backend&fontSize=18&fontColor=ffffff&fontAlign=50"/>
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=nodejs,express,prisma&perline=5"/>
-</p>
+<p align="left"><img src="https://skillicons.dev/icons?i=nodejs,express,prisma&perline=5"/></p>
 
-| Skill | Level |
-|:--|:--|
-| 🟢 Node.js | ▰▰▰▰▰▰▰▰▱▱ 82% |
-| 🚂 Express.js | ▰▰▰▰▰▰▰▰▱▱ 80% |
-| 🔷 Prisma ORM | ▰▰▰▰▰▰▰▱▱▱ 75% |
+🟢 Node.js &nbsp;▰▰▰▰▰▰▰▰▱▱&nbsp; **82%**<br/>
+🚂 Express.js &nbsp;▰▰▰▰▰▰▰▰▱▱&nbsp; **80%**<br/>
+🔷 Prisma ORM &nbsp;▰▰▰▰▰▰▰▱▱▱&nbsp; **75%**
 
 </td>
 <td width="50%" valign="top">
 
 <img src="https://capsule-render.vercel.app/api?type=soft&color=0:4169E1,100:00D4FF&height=45&section=header&text=Database&fontSize=18&fontColor=ffffff&fontAlign=50"/>
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,redis&perline=5"/>
-</p>
+<p align="left"><img src="https://skillicons.dev/icons?i=mongodb,postgres,redis&perline=5"/></p>
 
-| Skill | Level |
-|:--|:--|
-| 🐘 PostgreSQL | ▰▰▰▰▰▰▰▰▱▱ 78% |
-| 🍃 MongoDB | ▰▰▰▰▰▰▰▱▱▱ 72% |
-| 🟥 Redis | ▰▰▰▰▰▰▱▱▱▱ 65% |
+🐘 PostgreSQL &nbsp;▰▰▰▰▰▰▰▰▱▱&nbsp; **78%**<br/>
+🍃 MongoDB &nbsp;▰▰▰▰▰▰▰▱▱▱&nbsp; **72%**<br/>
+🟥 Redis &nbsp;▰▰▰▰▰▰▱▱▱▱&nbsp; **65%**
 
 <br/>
 
 <img src="https://capsule-render.vercel.app/api?type=soft&color=0:6C63FF,100:00D4FF&height=45&section=header&text=Cloud%20%26%20DevOps&fontSize=18&fontColor=ffffff&fontAlign=50"/>
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=vercel,netlify,docker,githubactions,github&perline=5"/>
-</p>
+<p align="left"><img src="https://skillicons.dev/icons?i=vercel,netlify,docker,githubactions,github&perline=5"/></p>
 
-| Skill | Level |
-|:--|:--|
-| 🐳 Docker | ▰▰▰▰▰▰▰░░░ 70% |
-| ▲ Vercel / Netlify | ▰▰▰▰▰▰▰▰░░ 80% |
+🐳 Docker &nbsp;▰▰▰▰▰▰▰░░░&nbsp; **70%**<br/>
+▲ Vercel / Netlify &nbsp;▰▰▰▰▰▰▰▰░░&nbsp; **80%**
 
 </td>
 </tr>
@@ -173,18 +157,16 @@ $ echo $CONTACT
 <tr>
 <td width="50%" valign="top">
 
-### 🛠️ Tools & Design
-<p align="left">
-<img src="https://skillicons.dev/icons?i=vscode,git,figma,postman,npm&perline=5"/>
-</p>
+**🛠️ Tools & Design**
+
+<p align="left"><img src="https://skillicons.dev/icons?i=vscode,git,figma,postman,npm&perline=5"/></p>
 
 </td>
 <td width="50%" valign="top">
 
-### 🤖 AI & APIs
-<p align="left">
-<img src="https://skillicons.dev/icons?i=openai,py&perline=5"/>
-</p>
+**🤖 AI & APIs**
+
+<p align="left"><img src="https://skillicons.dev/icons?i=openai,py&perline=5"/></p>
 
 </td>
 </tr>
