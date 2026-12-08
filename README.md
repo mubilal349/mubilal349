@@ -183,7 +183,7 @@ I'm open to full-time roles, freelance projects and collaborations.
 If you have an idea worth building, let's talk.
 
 <a href="mailto:mubilal349@gmail.com"><img src="https://img.shields.io/badge/Email-mubilal349%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://linkedin.com/in/mubilal"><img src="https://img.shields.io/badge/LinkedIn-mubilal-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://linkedin.com/in/mubilall"><img src="https://img.shields.io/badge/LinkedIn-mubilal-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 
 <br/><br/>
 
