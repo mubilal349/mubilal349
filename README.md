@@ -1,134 +1,173 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:6C63FF,100:00D4FF&text=Muhammad%20Bilal&fontAlign=50&fontAlignY=38&fontSize=52&fontColor=ffffff&desc=Full%20Stack%20Developer%20%7C%20AI%20Integration%20%7C%20SaaS&descAlign=50&descAlignY=58&descSize=18" width="100%" alt="Muhammad Bilal banner"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:0D1117,50:3B2FCC,100:00D4FF&text=Muhammad%20Bilal&fontColor=ffffff&fontSize=56&fontAlignY=42&desc=Full%20Stack%20Developer%20%C2%B7%20AI%20Enthusiast%20%C2%B7%20Software%20Engineer&descAlignY=64&descSize=17&animation=fadeIn" width="100%" alt="Muhammad Bilal"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=6C63FF&center=true&vCenter=true&width=620&lines=Building+scalable+web+applications;Turning+ideas+into+production-grade+products;Always+learning%2C+always+shipping" alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=00D4FF&center=true&vCenter=true&width=640&lines=Building+scalable+web+applications;Full+Stack+%7C+AI+Integration+%7C+SaaS;Clean+code.+Real+products.+Continuous+growth." alt="Typing animation"/>
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mubilal)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mubilal349@gmail.com)
-[![Open to Work](https://img.shields.io/badge/Open%20to%20Work-6C63FF?style=for-the-badge&logo=checkmarx&logoColor=white)](mailto:mubilal349@gmail.com)
+<a href="https://linkedin.com/in/mubilal"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:mubilal349@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://github.com/mubilal349?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
-<img src="https://komarev.com/ghpvc/?username=mubilal349&label=Profile%20Views&color=6C63FF&style=flat-square" alt="Profile views"/>
-<img src="https://img.shields.io/github/followers/mubilal349?style=flat-square&color=00D4FF&labelColor=181717" alt="Followers"/>
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=mubilal349&label=Views&color=3B2FCC&style=flat-square"/>
+<img src="https://img.shields.io/github/followers/mubilal349?label=Followers&style=flat-square&color=00D4FF&labelColor=0D1117"/>
+<img src="https://img.shields.io/github/stars/mubilal349?label=Stars&style=flat-square&color=3B2FCC&labelColor=0D1117"/>
+<img src="https://img.shields.io/github/repos/mubilal349?label=Repos&style=flat-square&color=00D4FF&labelColor=0D1117"/>
 
 </div>
 
----
+<br/>
 
-## About Me
-
-I'm a **Software Engineering graduate** based in Pakistan 🇵🇰, focused on building scalable, production-ready web products with clean architecture and thoughtful AI integration.
-
-- 🔭 **Currently building:** an AI Customer Support Platform and SaaS applications
-- 🌱 **Currently learning:** Next.js, TypeScript, Prisma, and Docker
-- 💬 **Ask me about:** React, Node.js, system design, and AI integration
-- 📫 **Reach me at:** [mubilal349@gmail.com](mailto:mubilal349@gmail.com)
-
----
-
-## Tech Stack
+## 👤 Profile Overview
 
 <table>
 <tr>
-<td width="160"><b>Frontend</b></td>
-<td><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,vite" alt="Frontend skills"/></td>
-</tr>
-<tr>
-<td><b>Backend</b></td>
-<td><img src="https://skillicons.dev/icons?i=nodejs,express,prisma" alt="Backend skills"/></td>
-</tr>
-<tr>
-<td><b>Databases</b></td>
-<td><img src="https://skillicons.dev/icons?i=postgres,mongodb,redis" alt="Database skills"/></td>
-</tr>
-<tr>
-<td><b>Cloud & DevOps</b></td>
-<td><img src="https://skillicons.dev/icons?i=docker,githubactions,vercel,netlify" alt="DevOps skills"/></td>
-</tr>
-<tr>
-<td><b>AI & APIs</b></td>
-<td><img src="https://skillicons.dev/icons?i=openai,py" alt="AI skills"/></td>
-</tr>
-<tr>
-<td><b>Tools & Design</b></td>
-<td><img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,npm" alt="Tools"/></td>
+<td width="46%" valign="top">
+
+### Developer Card
+
+| | |
+| :-- | :-- |
+| 👨‍💻 **Name** | Muhammad Bilal |
+| 🎓 **Education** | Software Engineering Graduate |
+| 💼 **Role** | Full Stack Developer |
+| 🤖 **Focus** | AI Integration & SaaS |
+| 📍 **Location** | Pakistan 🇵🇰 |
+| ⚡ **Status** | Open to Work |
+| 📫 **Contact** | [mubilal349@gmail.com](mailto:mubilal349@gmail.com) |
+
+**Mission** — Turning ideas into scalable, production-grade products, one clean commit at a time.
+
+</td>
+<td width="54%" valign="top" align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=mubilal349&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=3B2FCC&text_color=C9D1D9&include_all_commits=true&rank_icon=github" width="100%" alt="GitHub stats"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mubilal349&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=C9D1D9" width="100%" alt="Top languages"/>
+
+</td>
 </tr>
 </table>
 
----
+<br/>
 
-## Featured Projects
+## 🧭 What I Do
+
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+
+### 🎨 Frontend
+Responsive, accessible interfaces with React, Next.js, TypeScript and Tailwind CSS.
+
+</td>
+<td width="33%" valign="top" align="center">
+
+### ⚙️ Backend
+Secure REST APIs and data layers using Node.js, Express, Prisma and PostgreSQL.
+
+</td>
+<td width="33%" valign="top" align="center">
+
+### 🤖 AI & Cloud
+LLM-powered features with OpenAI, containerized with Docker and deployed to the cloud.
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,vite,nodejs,express,prisma,postgres,mongodb,redis,docker,githubactions,vercel,netlify,openai,py,git,github,vscode,figma,postman,npm&perline=9" alt="Tech stack"/>
+
+</div>
+
+<br/>
+
+## 🚀 Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### 🤖 AI Customer Support Platform
-
-AI-powered SaaS application with document chat, authentication, analytics, and a modern dashboard.
+*AI-powered SaaS with document chat, authentication, analytics and a modern dashboard.*
 
 <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express-404D59?style=flat-square&logo=express&logoColor=white"/>
 <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white"/>
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
 <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white"/>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
 <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
 
-[View Project →](https://github.com/mubilal349?tab=repositories)
+**[View on GitHub →](https://github.com/mubilal349?tab=repositories)**
 
 </td>
 <td width="50%" valign="top">
 
 ### 🛒 Islampur Bazaar
+*Modern e-commerce platform with a complete shopping experience.*
 
-Modern e-commerce platform delivering a complete shopping experience.
+`Authentication` `Admin Dashboard` `Shopping Cart` `Wishlist` `Product Management` `Categories` `Responsive Design`
 
-**Highlights:** Authentication · Admin Dashboard · Shopping Cart · Wishlist · Product Management · Categories · Responsive Design
+<br/>
 
-[View Project →](https://github.com/mubilal349?tab=repositories)
+**[View on GitHub →](https://github.com/mubilal349?tab=repositories)**
 
 </td>
 </tr>
 </table>
 
----
+<br/>
 
-## 2026 Goals
-
-| Goal | Focus |
-| :--- | :--- |
-| 🚀 Master full stack development | Next.js, TypeScript, system design |
-| ☁️ Learn cloud deployment | Docker, CI/CD, scalable hosting |
-| 🏗️ Build a production-level SaaS | Auth, billing, analytics, AI features |
-| 🌍 Contribute to open source | Meaningful pull requests and collaboration |
-
----
-
-## GitHub Stats
+## 📈 Activity & Contributions
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=mubilal349&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&icon_color=00D4FF" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mubilal349&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF" alt="Top languages"/>
+<img src="https://streak-stats.demolab.com?user=mubilal349&theme=tokyonight&hide_border=true&background=0D1117&ring=00D4FF&fire=3B2FCC&currStreakLabel=00D4FF" alt="Streak"/>
 
-<img src="https://streak-stats.demolab.com?user=mubilal349&theme=tokyonight&hide_border=true&background=0D1117&ring=6C63FF&fire=00D4FF&currStreakLabel=6C63FF" alt="GitHub streak"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mubilal349&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00D4FF&line=3B2FCC&point=ffffff" alt="Activity graph"/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mubilal349&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00D4FF&line=6C63FF&point=ffffff" alt="Contribution graph"/>
+<img src="https://github-profile-trophy.vercel.app/?username=mubilal349&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" alt="Trophies"/>
 
 </div>
 
----
+<br/>
+
+## 🎯 2026 Roadmap
+
+| | Goal | Focus |
+| :-: | :-- | :-- |
+| 🚀 | **Master Full Stack Development** | Next.js, TypeScript, system design |
+| ☁️ | **Learn Cloud Deployment** | Docker, CI/CD, scalable hosting |
+| 🏗️ | **Build a Production-Level SaaS** | Auth, billing, analytics, AI features |
+| 🌍 | **Contribute to Open Source** | Meaningful pull requests and collaboration |
+
+<br/>
+
+## 🤝 Let's Work Together
 
 <div align="center">
 
+I'm open to full-time roles, freelance projects and collaborations.
+If you have an idea worth building, let's talk.
+
+<a href="mailto:mubilal349@gmail.com"><img src="https://img.shields.io/badge/Email-mubilal349%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://linkedin.com/in/mubilal"><img src="https://img.shields.io/badge/LinkedIn-mubilal-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+
+<br/><br/>
+
 > *"First, solve the problem. Then, write the code."* — John Johnson
 
-**Thanks for visiting! If you like my work, consider giving a ⭐ to my repositories.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:6C63FF,100:00D4FF&section=footer" width="100%" alt="Footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:3B2FCC,100:00D4FF&section=footer" width="100%" alt="Footer"/>
 
 </div>
