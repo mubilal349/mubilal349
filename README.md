@@ -156,9 +156,7 @@ LLM-powered features with OpenAI, containerized with Docker and deployed to the 
 
 <img src="https://streak-stats.demolab.com?user=mubilal349&theme=tokyonight&hide_border=true&background=0D1117&ring=00D4FF&fire=3B2FCC&currStreakLabel=00D4FF" alt="Streak"/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mubilal349&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00D4FF&line=3B2FCC&point=ffffff" alt="Activity graph"/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=mubilal349&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" alt="Trophies"/>
 
 </div>
 
