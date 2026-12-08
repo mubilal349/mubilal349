@@ -42,11 +42,28 @@
 **Mission** — Turning ideas into scalable, production-grade products, one clean commit at a time.
 
 </td>
-<td width="54%" valign="top" align="center">
+<td width="54%" valign="top">
 
-<img src="https://github-readme-stats.vercel.app/api?username=mubilal349&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=3B2FCC&text_color=C9D1D9&include_all_commits=true&rank_icon=github" width="100%" alt="GitHub stats"/>
+### 📊 GitHub Stats
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mubilal349&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=C9D1D9" width="100%" alt="Top languages"/>
+```text
+╭──────────────────────────────────────────╮
+│  ⭐  Total Stars        :  00             │
+│  🔀  Total Commits      :  000            │
+│  📦  Public Repos       :  00             │
+│  🔔  Pull Requests      :  00             │
+│  🐛  Issues Opened      :  00             │
+│  👥  Followers          :  00             │
+╰──────────────────────────────────────────╯
+```
+
+### 💻 Top Languages
+
+```text
+HTML / CSS   ██████████████████░░  92%
+JavaScript   ██████████████████░░  90%
+TypeScript   █████████████████░░░  85%
+```
 
 </td>
 </tr>
