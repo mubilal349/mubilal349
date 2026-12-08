@@ -21,7 +21,7 @@
 
 <br/>
 
-## 👤 Profile Overview
+## <img src="https://api.iconify.design/lucide/user.svg?color=%2300D4FF&height=26" height="26" alt="user"/> Profile Overview
 
 <table>
 <tr>
@@ -29,41 +29,39 @@
 
 ### Developer Card
 
-| | |
-| :-- | :-- |
-| 👨‍💻 **Name** | Muhammad Bilal |
-| 🎓 **Education** | Software Engineering Graduate |
-| 💼 **Role** | Full Stack Developer |
-| 🤖 **Focus** | AI Integration & SaaS |
-| 📍 **Location** | Pakistan 🇵🇰 |
-| ⚡ **Status** | Open to Work |
-| 📫 **Contact** | [mubilal349@gmail.com](mailto:mubilal349@gmail.com) |
+<table>
+<tr><td><img src="https://api.iconify.design/lucide/user.svg?color=%2300D4FF&height=18" height="18" alt="user"/></td><td><b>Name</b></td><td>Muhammad Bilal</td></tr>
+<tr><td><img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%2300D4FF&height=18" height="18" alt="graduation-cap"/></td><td><b>Education</b></td><td>Software Engineering Graduate</td></tr>
+<tr><td><img src="https://api.iconify.design/lucide/briefcase.svg?color=%2300D4FF&height=18" height="18" alt="briefcase"/></td><td><b>Role</b></td><td>Full Stack Developer</td></tr>
+<tr><td><img src="https://api.iconify.design/lucide/bot.svg?color=%2300D4FF&height=18" height="18" alt="bot"/></td><td><b>Focus</b></td><td>AI Integration &amp; SaaS</td></tr>
+<tr><td><img src="https://api.iconify.design/lucide/map-pin.svg?color=%2300D4FF&height=18" height="18" alt="map-pin"/></td><td><b>Location</b></td><td>Pakistan</td></tr>
+<tr><td><img src="https://api.iconify.design/lucide/zap.svg?color=%2300D4FF&height=18" height="18" alt="zap"/></td><td><b>Status</b></td><td>Open to Work</td></tr>
+<tr><td><img src="https://api.iconify.design/lucide/mail.svg?color=%2300D4FF&height=18" height="18" alt="mail"/></td><td><b>Contact</b></td><td><a href="mailto:mubilal349@gmail.com">mubilal349@gmail.com</a></td></tr>
+</table>
 
-**Mission** — Turning ideas into scalable, production-grade products, one clean commit at a time.
+**Mission:** Turning ideas into scalable, production-grade products, one clean commit at a time.
 
 </td>
 <td width="54%" valign="top">
 
-### 📊 GitHub Stats
+### <img src="https://api.iconify.design/lucide/chart-no-axes-column.svg?color=%2300D4FF&height=24" height="24" alt="chart-no-axes-column"/> GitHub Stats
 
-```text
-╭──────────────────────────────────────────╮
-│  ⭐  Total Stars        :  00             │
-│  🔀  Total Commits      :  000            │
-│  📦  Public Repos       :  00             │
-│  🔔  Pull Requests      :  00             │
-│  🐛  Issues Opened      :  00             │
-│  👥  Followers          :  00             │
-╰──────────────────────────────────────────╯
-```
+<table>
+<tr><td><img src="https://api.iconify.design/lucide/star.svg?color=%2300D4FF&height=18" height="18" alt="star"/></td><td><b>Total Stars</b></td><td align="right"><code>00</code></td></tr>
+<tr><td><img src="https://api.iconify.design/lucide/git-commit-horizontal.svg?color=%2300D4FF&height=18" height="18" alt="git-commit-horizontal"/></td><td><b>Total Commits</b></td><td align="right"><code>000</code></td></tr>
+<tr><td><img src="https://api.iconify.design/lucide/book-marked.svg?color=%2300D4FF&height=18" height="18" alt="book-marked"/></td><td><b>Public Repos</b></td><td align="right"><code>00</code></td></tr>
+<tr><td><img src="https://api.iconify.design/lucide/git-pull-request.svg?color=%2300D4FF&height=18" height="18" alt="git-pull-request"/></td><td><b>Pull Requests</b></td><td align="right"><code>00</code></td></tr>
+<tr><td><img src="https://api.iconify.design/lucide/circle-dot.svg?color=%2300D4FF&height=18" height="18" alt="circle-dot"/></td><td><b>Issues Opened</b></td><td align="right"><code>00</code></td></tr>
+<tr><td><img src="https://api.iconify.design/lucide/users.svg?color=%2300D4FF&height=18" height="18" alt="users"/></td><td><b>Followers</b></td><td align="right"><code>00</code></td></tr>
+</table>
 
-### 💻 Top Languages
+### <img src="https://api.iconify.design/lucide/code-xml.svg?color=%2300D4FF&height=24" height="24" alt="code-xml"/> Top Languages
 
-```text
-HTML / CSS   ██████████████████░░  92%
-JavaScript   ██████████████████░░  90%
-TypeScript   █████████████████░░░  85%
-```
+<table>
+<tr><td><img src="https://cdn.simpleicons.org/html5/E34F26" height="20" alt="html5"/></td><td><b>HTML / CSS</b></td><td><code>██████████████████░░</code></td><td align="right"><b>92%</b></td></tr>
+<tr><td><img src="https://cdn.simpleicons.org/javascript/F7DF1E" height="20" alt="javascript"/></td><td><b>JavaScript</b></td><td><code>██████████████████░░</code></td><td align="right"><b>90%</b></td></tr>
+<tr><td><img src="https://cdn.simpleicons.org/typescript/3178C6" height="20" alt="typescript"/></td><td><b>TypeScript</b></td><td><code>█████████████████░░░</code></td><td align="right"><b>85%</b></td></tr>
+</table>
 
 </td>
 </tr>
@@ -71,25 +69,31 @@ TypeScript   █████████████████░░░  85%
 
 <br/>
 
-## 🧭 What I Do
+## <img src="https://api.iconify.design/lucide/compass.svg?color=%2300D4FF&height=26" height="26" alt="compass"/> What I Do
 
 <table>
 <tr>
 <td width="33%" valign="top" align="center">
 
-### 🎨 Frontend
+<img src="https://api.iconify.design/lucide/palette.svg?color=%2300D4FF&height=40" height="40" alt="palette"/>
+
+### Frontend
 Responsive, accessible interfaces with React, Next.js, TypeScript and Tailwind CSS.
 
 </td>
 <td width="33%" valign="top" align="center">
 
-### ⚙️ Backend
+<img src="https://api.iconify.design/lucide/server.svg?color=%2300D4FF&height=40" height="40" alt="server"/>
+
+### Backend
 Secure REST APIs and data layers using Node.js, Express, Prisma and PostgreSQL.
 
 </td>
 <td width="33%" valign="top" align="center">
 
-### 🤖 AI & Cloud
+<img src="https://api.iconify.design/lucide/brain-circuit.svg?color=%2300D4FF&height=40" height="40" alt="brain-circuit"/>
+
+### AI &amp; Cloud
 LLM-powered features with OpenAI, containerized with Docker and deployed to the cloud.
 
 </td>
@@ -98,7 +102,7 @@ LLM-powered features with OpenAI, containerized with Docker and deployed to the 
 
 <br/>
 
-## 🛠️ Tech Stack
+## <img src="https://api.iconify.design/lucide/wrench.svg?color=%2300D4FF&height=26" height="26" alt="wrench"/> Tech Stack
 
 <div align="center">
 
@@ -108,13 +112,13 @@ LLM-powered features with OpenAI, containerized with Docker and deployed to the 
 
 <br/>
 
-## 🚀 Featured Projects
+## <img src="https://api.iconify.design/lucide/rocket.svg?color=%2300D4FF&height=26" height="26" alt="rocket"/> Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 AI Customer Support Platform
+### <img src="https://api.iconify.design/lucide/bot.svg?color=%2300D4FF&height=24" height="24" alt="bot"/> AI Customer Support Platform
 *AI-powered SaaS with document chat, authentication, analytics and a modern dashboard.*
 
 <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
@@ -126,19 +130,19 @@ LLM-powered features with OpenAI, containerized with Docker and deployed to the 
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
 <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
 
-**[View on GitHub →](https://github.com/mubilal349?tab=repositories)**
+**[View on GitHub](https://github.com/mubilal349?tab=repositories)**
 
 </td>
 <td width="50%" valign="top">
 
-### 🛒 Islampur Bazaar
+### <img src="https://api.iconify.design/lucide/shopping-cart.svg?color=%2300D4FF&height=24" height="24" alt="shopping-cart"/> Islampur Bazaar
 *Modern e-commerce platform with a complete shopping experience.*
 
 `Authentication` `Admin Dashboard` `Shopping Cart` `Wishlist` `Product Management` `Categories` `Responsive Design`
 
 <br/>
 
-**[View on GitHub →](https://github.com/mubilal349?tab=repositories)**
+**[View on GitHub](https://github.com/mubilal349?tab=repositories)**
 
 </td>
 </tr>
@@ -146,7 +150,7 @@ LLM-powered features with OpenAI, containerized with Docker and deployed to the 
 
 <br/>
 
-## 📈 Activity & Contributions
+## <img src="https://api.iconify.design/lucide/activity.svg?color=%2300D4FF&height=26" height="26" alt="activity"/> Activity &amp; Contributions
 
 <div align="center">
 
@@ -160,18 +164,18 @@ LLM-powered features with OpenAI, containerized with Docker and deployed to the 
 
 <br/>
 
-## 🎯 2026 Roadmap
+## <img src="https://api.iconify.design/lucide/target.svg?color=%2300D4FF&height=26" height="26" alt="target"/> 2026 Roadmap
 
-| | Goal | Focus |
-| :-: | :-- | :-- |
-| 🚀 | **Master Full Stack Development** | Next.js, TypeScript, system design |
-| ☁️ | **Learn Cloud Deployment** | Docker, CI/CD, scalable hosting |
-| 🏗️ | **Build a Production-Level SaaS** | Auth, billing, analytics, AI features |
-| 🌍 | **Contribute to Open Source** | Meaningful pull requests and collaboration |
+<table>
+<tr><td><img src="https://api.iconify.design/lucide/rocket.svg?color=%2300D4FF&height=20" height="20" alt="rocket"/></td><td><b>Master Full Stack Development</b></td><td>Next.js, TypeScript, system design</td></tr>
+<tr><td><img src="https://api.iconify.design/lucide/cloud.svg?color=%2300D4FF&height=20" height="20" alt="cloud"/></td><td><b>Learn Cloud Deployment</b></td><td>Docker, CI/CD, scalable hosting</td></tr>
+<tr><td><img src="https://api.iconify.design/lucide/hammer.svg?color=%2300D4FF&height=20" height="20" alt="hammer"/></td><td><b>Build a Production-Level SaaS</b></td><td>Auth, billing, analytics, AI features</td></tr>
+<tr><td><img src="https://api.iconify.design/lucide/globe.svg?color=%2300D4FF&height=20" height="20" alt="globe"/></td><td><b>Contribute to Open Source</b></td><td>Meaningful pull requests and collaboration</td></tr>
+</table>
 
 <br/>
 
-## 🤝 Let's Work Together
+## <img src="https://api.iconify.design/lucide/handshake.svg?color=%2300D4FF&height=26" height="26" alt="handshake"/> Let's Work Together
 
 <div align="center">
 
