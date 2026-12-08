@@ -106,7 +106,7 @@ LLM-powered features with OpenAI, containerized with Docker and deployed to the 
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,vite,nodejs,express,prisma,postgres,mongodb,redis,docker,githubactions,vercel,netlify,openai,py,git,github,vscode,figma,postman,npm&perline=9" alt="Tech stack"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,vite,nodejs,express,prisma,postgres,mongodb,redis,docker,githubactions,vercel,netlify,py,git,github,vscode,figma,postman,npm&perline=9" alt="Tech stack"/>
 
 </div>
 
