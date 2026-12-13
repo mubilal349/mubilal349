@@ -185,7 +185,7 @@ If you have an idea worth building, let's talk.
 
 <br/><br/>
 
-> *"First, solve the problem. Then, write the code."* — John Johnson
+ *"First, solve the problem. Then, write the code."* — John Johnson
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:3B2FCC,100:00D4FF&section=footer" width="100%" alt="Footer"/>
 
