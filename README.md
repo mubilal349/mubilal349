@@ -30,8 +30,9 @@
 
 <!-- ==================== SECTION 1: 3D PROFILE & TELEMETRY ==================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&height=65&color=0:0D1117,50:3B2FCC,100:0D1117&text=DEVELOPER%20IDENTITY%20%26%20TELEMETRY&fontColor=00D4FF&fontSize=22&fontAlignY=52&animation=fadeIn" width="100%" alt="Developer Identity"/>
+  <img src="./assets/header-identity.svg" width="100%" alt="Developer Identity"/>
 </div>
+
 
 <br/>
 
