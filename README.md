@@ -15,7 +15,7 @@
 <img src="https://komarev.com/ghpvc/?username=mubilal349&label=Views&color=3B2FCC&style=flat-square"/>
 <img src="https://img.shields.io/github/followers/mubilal349?label=Followers&style=flat-square&color=00D4FF&labelColor=0D1117"/>
 <img src="https://img.shields.io/github/stars/mubilal349?label=Stars&style=flat-square&color=3B2FCC&labelColor=0D1117"/>
-<img src="https://img.shields.io/github/repos/mubilal349?label=Repos&style=flat-square&color=00D4FF&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/Repos-53-00D4FF?style=flat-square&labelColor=0D1117"/>
 
 </div>
 
@@ -47,12 +47,12 @@
 ### <img src="https://api.iconify.design/lucide/chart-no-axes-column.svg?color=%2300D4FF&height=24" height="24" alt="chart-no-axes-column"/> GitHub Stats
 
 <table>
-<tr><td><img src="https://api.iconify.design/lucide/star.svg?color=%2300D4FF&height=18" height="18" alt="star"/></td><td><b>Total Stars</b></td><td align="right"><code>00</code></td></tr>
-<tr><td><img src="https://api.iconify.design/lucide/git-commit-horizontal.svg?color=%2300D4FF&height=18" height="18" alt="git-commit-horizontal"/></td><td><b>Total Commits</b></td><td align="right"><code>000</code></td></tr>
-<tr><td><img src="https://api.iconify.design/lucide/book-marked.svg?color=%2300D4FF&height=18" height="18" alt="book-marked"/></td><td><b>Public Repos</b></td><td align="right"><code>00</code></td></tr>
+<tr><td><img src="https://api.iconify.design/lucide/star.svg?color=%2300D4FF&height=18" height="18" alt="star"/></td><td><b>Total Stars</b></td><td align="right"><code>10</code></td></tr>
+<tr><td><img src="https://api.iconify.design/lucide/git-commit-horizontal.svg?color=%2300D4FF&height=18" height="18" alt="git-commit-horizontal"/></td><td><b>Total Commits</b></td><td align="right"><code>541</code></td></tr>
+<tr><td><img src="https://api.iconify.design/lucide/book-marked.svg?color=%2300D4FF&height=18" height="18" alt="book-marked"/></td><td><b>Public Repos</b></td><td align="right"><code>53</code></td></tr>
 <tr><td><img src="https://api.iconify.design/lucide/git-pull-request.svg?color=%2300D4FF&height=18" height="18" alt="git-pull-request"/></td><td><b>Pull Requests</b></td><td align="right"><code>00</code></td></tr>
 <tr><td><img src="https://api.iconify.design/lucide/circle-dot.svg?color=%2300D4FF&height=18" height="18" alt="circle-dot"/></td><td><b>Issues Opened</b></td><td align="right"><code>00</code></td></tr>
-<tr><td><img src="https://api.iconify.design/lucide/users.svg?color=%2300D4FF&height=18" height="18" alt="users"/></td><td><b>Followers</b></td><td align="right"><code>00</code></td></tr>
+<tr><td><img src="https://api.iconify.design/lucide/users.svg?color=%2300D4FF&height=18" height="18" alt="users"/></td><td><b>Followers</b></td><td align="right"><code>02</code></td></tr>
 </table>
 
 ### <img src="https://api.iconify.design/lucide/code-xml.svg?color=%2300D4FF&height=24" height="24" alt="code-xml"/> Top Languages
