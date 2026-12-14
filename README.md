@@ -216,7 +216,8 @@ Intelligent LLM & RAG pipelines powered by **OpenAI**, containerized with **Dock
   <br/><br/>
 
   <!-- Reliable Contribution Activity Graph -->
-  <img src="./assets/contribution-pulse.svg" width="100%" alt="Contribution Graph"/>
+ <img src="[https://raw.githubusercontent.com/mubilal349/mubilal349/main/assets/contribution-pulse.svg](https://raw.githubusercontent.com/mubilal349/mubilal349/main/assets/contribution-pulse.svg)" width="100%" alt="Contribution Graph"/>
+
 
 
   <br/>
