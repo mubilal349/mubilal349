@@ -216,7 +216,8 @@ Intelligent LLM & RAG pipelines powered by **OpenAI**, containerized with **Dock
   <br/><br/>
 
   <!-- Reliable Contribution Activity Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mubilal349&theme=tokyo-night&bg_color=0D1117&color=00D4FF&line=3B2FCC&point=00D4FF&area=true&hide_border=true" width="100%" alt="Contribution Graph"/>
+  <img src="./assets/contribution-pulse.svg" width="100%" alt="Contribution Graph"/>
+
 
   <br/>
 
