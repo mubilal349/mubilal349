@@ -112,53 +112,80 @@ LLM-powered features with OpenAI, containerized with Docker and deployed to the 
 
 <br/>
 
-## 🚀 Featured Projects
+## <img src="https://api.iconify.design/lucide/rocket.svg?color=%2300D4FF&height=26" height="26" alt="rocket"/> Featured Projects
 
-\<table> \<tr> \<td width="50%" valign="top">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 🤖 SupportAI – AI Customer Support Platform
+### <img src="https://api.iconify.design/lucide/bot.svg?color=%2300D4FF&height=24" height="24" alt="bot"/> SupportAI
+*AI-powered customer support SaaS with document chat, authentication, analytics and a modern dashboard.*
 
-*AI-powered customer support SaaS with document-based chat, authentication, analytics, and a modern dashboard.*
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express-404D59?style=flat-square&logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
 
-`Next.js` `TypeScript` `Express.js` `Prisma` `PostgreSQL` `OpenAI` `Docker` `Redis`
+**[View on GitHub](https://github.com/mubilal349?tab=repositories)**
 
-[**View on GitHub**](https://github.com/mubilal349?tab=repositories)
+</td>
+<td width="50%" valign="top">
 
-\</td> \<td width="50%" valign="top">
+### <img src="https://api.iconify.design/lucide/truck.svg?color=%2300D4FF&height=24" height="24" alt="truck"/> FleetFlow
+*Fleet and logistics management platform for tracking vehicles, drivers, trips and maintenance.*
 
-### 🚚 FleetFlow – Fleet Management System
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white"/>
 
-*Full-stack fleet management platform designed to streamline vehicle operations, driver management, trip tracking, and fleet activities.*
+`Vehicle Tracking` `Driver Management` `Trip Scheduling` `Analytics Dashboard`
 
-`React` `Node.js` `Express.js` `MongoDB` `REST API` `Tailwind CSS`
+**[View on GitHub](https://github.com/mubilal349?tab=repositories)**
 
-[**View on GitHub**](https://github.com/mubilal349?tab=repositories)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
+### <img src="https://api.iconify.design/lucide/briefcase.svg?color=%2300D4FF&height=24" height="24" alt="briefcase"/> HireHub
+*Job portal connecting recruiters and candidates with listings, applications and hiring pipelines.*
 
-### 💼 HireHub – Job Portal Platform
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express-404D59?style=flat-square&logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
 
-*Full-stack recruitment platform connecting candidates and recruiters with job listings, applications, company profiles, and dedicated dashboards.*
+`Authentication` `Job Listings` `Applications` `Recruiter Dashboard`
 
-`React` `Vite` `Tailwind CSS` `Supabase` `PostgreSQL` `Authentication`
+**[View on GitHub](https://github.com/mubilal349?tab=repositories)**
 
-[**View on GitHub**](https://github.com/mubilal349/HireHub)
+</td>
+<td width="50%" valign="top">
 
-\</td> \<td width="50%" valign="top">
+### <img src="https://api.iconify.design/lucide/message-circle.svg?color=%2300D4FF&height=24" height="24" alt="message-circle"/> Connectly
+*Real-time social and messaging platform with chat, profiles and live notifications.*
 
-### 🌐 Connectly – Social Media Platform
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
 
-*Full-stack social networking application featuring posts, stories, real-time messaging, user profiles, follow requests, notifications, and privacy controls.*
+`Real-time Chat` `User Profiles` `Notifications` `Responsive Design`
 
-`React` `Node.js` `Express.js` `MongoDB` `Socket.IO` `Cloudinary` `JWT` `Tailwind CSS`
+**[View on GitHub](https://github.com/mubilal349?tab=repositories)**
 
-[**View on GitHub**](https://github.com/mubilal349/CodeAlpha_Connectly_Project01)
+</td>
+</tr>
+</table>
 
-\</td>
-\</tr>
-\</table>
-
-\<br/>
+<br/>
 
 
 ## <img src="https://api.iconify.design/lucide/activity.svg?color=%2300D4FF&height=26" height="26" alt="activity"/> Activity &amp; Contributions
