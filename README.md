@@ -8,7 +8,7 @@
 <!-- ==================== 3D HERO BANNER ==================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:090D16,45:3B2FCC,100:00D4FF&text=Muhammad%20Bilal&fontColor=ffffff&fontSize=58&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%97%86%20AI%20Systems%20%E2%97%86%20SaaS%20Architect&descAlignY=60&descSize=18&animation=twinkling" width="100%" alt="Muhammad Bilal 3D Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:090D16,45:3B2FCC,100:00D4FF&text=Muhammad%20Bilal&fontColor=ffffff&fontSize=58&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20Systems%20%7C%20SaaS%20Architect&descAlignY=60&descSize=18&animation=twinkling" width="100%" alt="Muhammad Bilal 3D Banner"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&width=720&lines=%E2%9A%A1+Architecting+scalable+3D-ready+web+applications;%F0%9F%A4%96+Full+Stack+Engineering+%7C+AI+%26+RAG+Integration+%7C+SaaS;%F0%9F%9A%80+Clean+code.+Production+products.+Continuous+evolution." alt="Typing animation"/>
 
@@ -30,7 +30,7 @@
 
 <!-- ==================== SECTION 1: 3D PROFILE & TELEMETRY ==================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=55&color=0:0D1117,50:3B2FCC,100:0D1117&text=%E2%97%88%20DEVELOPER%20IDENTITY%20%26%20TELEMETRY%20%E2%97%88&fontColor=00D4FF&fontSize=20&animation=fadeIn" width="100%" alt="Developer Identity"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&height=65&color=0:0D1117,50:3B2FCC,100:0D1117&text=DEVELOPER%20IDENTITY%20%26%20TELEMETRY&fontColor=00D4FF&fontSize=22&fontAlignY=52&animation=fadeIn" width="100%" alt="Developer Identity"/>
 </div>
 
 <br/>
@@ -72,7 +72,7 @@
 
 <!-- ==================== SECTION 2: 3D ARCHITECTURE PILLARS ==================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=55&color=0:0D1117,50:3B2FCC,100:0D1117&text=%E2%97%88%20ENGINEERING%20PILLARS%20%E2%97%88&fontColor=00D4FF&fontSize=20&animation=fadeIn" width="100%" alt="Engineering Pillars"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&height=65&color=0:0D1117,50:3B2FCC,100:0D1117&text=ENGINEERING%20PILLARS&fontColor=00D4FF&fontSize=22&fontAlignY=52&animation=fadeIn" width="100%" alt="Engineering Pillars"/>
 </div>
 
 <br/>
@@ -116,7 +116,7 @@ Intelligent LLM & RAG pipelines powered by **OpenAI**, containerized with **Dock
 
 <!-- ==================== SECTION 3: 3D TECH ARSENAL ==================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=55&color=0:0D1117,50:3B2FCC,100:0D1117&text=%E2%97%88%20TECH%20STACK%20ARSENAL%20%E2%97%88&fontColor=00D4FF&fontSize=20&animation=fadeIn" width="100%" alt="Tech Stack"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&height=65&color=0:0D1117,50:3B2FCC,100:0D1117&text=TECH%20STACK%20ARSENAL&fontColor=00D4FF&fontSize=22&fontAlignY=52&animation=fadeIn" width="100%" alt="Tech Stack"/>
   <br/><br/>
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,vite,nodejs,express,prisma,postgres,mongodb,redis,docker,githubactions,vercel,netlify,py,git,github,vscode,figma,postman,npm&perline=9" alt="Tech Stack Icons"/>
@@ -127,7 +127,7 @@ Intelligent LLM & RAG pipelines powered by **OpenAI**, containerized with **Dock
 
 <!-- ==================== SECTION 4: FEATURED 3D PROJECT SHOWCASE ==================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=55&color=0:0D1117,50:3B2FCC,100:0D1117&text=%E2%97%88%20FEATURED%20PRODUCTION%20BUILDS%20%E2%97%88&fontColor=00D4FF&fontSize=20&animation=fadeIn" width="100%" alt="Featured Projects"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&height=65&color=0:0D1117,50:3B2FCC,100:0D1117&text=FEATURED%20PRODUCTION%20BUILDS&fontColor=00D4FF&fontSize=22&fontAlignY=52&animation=fadeIn" width="100%" alt="Featured Projects"/>
 </div>
 
 <br/>
@@ -205,16 +205,16 @@ Intelligent LLM & RAG pipelines powered by **OpenAI**, containerized with **Dock
 
 <!-- ==================== SECTION 5: 3D CONTRIBUTION GRAPH & STREAK ==================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=55&color=0:0D1117,50:3B2FCC,100:0D1117&text=%E2%97%88%203D%20CONTRIBUTION%20MATRIX%20%26%20STREAK%20%E2%97%88&fontColor=00D4FF&fontSize=20&animation=fadeIn" width="100%" alt="3D Contributions"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&height=65&color=0:0D1117,50:3B2FCC,100:0D1117&text=3D%20CONTRIBUTION%20MATRIX%20%26%20STREAK&fontColor=00D4FF&fontSize=22&fontAlignY=52&animation=fadeIn" width="100%" alt="3D Contributions"/>
   <br/><br/>
 
-  <!-- 3D Isometric Contribution Cube -->
-  <img src="https://raw.githubusercontent.com/mubilal349/mubilal349/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Isometric Contributions"/>
+  <!-- 3D Isometric Contribution Cube (relative path works on both main and master branches once Action runs) -->
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Isometric Contributions"/>
 
-  <br/>
+  <br/><br/>
 
-  <!-- Animated Activity Pulse Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mubilal349&bg_color=0D1117&color=00D4FF&line=3B2FCC&point=00D4FF&area=true&hide_border=true" width="100%" alt="Contribution Graph"/>
+  <!-- Reliable Contribution Activity Graph -->
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mubilal349&theme=tokyo-night&bg_color=0D1117&color=00D4FF&line=3B2FCC&point=00D4FF&area=true&hide_border=true" width="100%" alt="Contribution Graph"/>
 
   <br/>
 
@@ -226,7 +226,7 @@ Intelligent LLM & RAG pipelines powered by **OpenAI**, containerized with **Dock
 
 <!-- ==================== SECTION 6: 2026 ENGINEERING ROADMAP ==================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=55&color=0:0D1117,50:3B2FCC,100:0D1117&text=%E2%97%88%202026%20ENGINEERING%20ROADMAP%20%E2%97%88&fontColor=00D4FF&fontSize=20&animation=fadeIn" width="100%" alt="2026 Roadmap"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&height=65&color=0:0D1117,50:3B2FCC,100:0D1117&text=2026%20ENGINEERING%20ROADMAP&fontColor=00D4FF&fontSize=22&fontAlignY=52&animation=fadeIn" width="100%" alt="2026 Roadmap"/>
 </div>
 
 <br/>
@@ -242,7 +242,7 @@ Intelligent LLM & RAG pipelines powered by **OpenAI**, containerized with **Dock
 
 <!-- ==================== SECTION 7: CONNECT & FOOTER ==================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=55&color=0:0D1117,50:3B2FCC,100:0D1117&text=%E2%97%88%20INITIALIZE%20COLLABORATION%20%E2%97%88&fontColor=00D4FF&fontSize=20&animation=fadeIn" width="100%" alt="Connect"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&height=65&color=0:0D1117,50:3B2FCC,100:0D1117&text=INITIALIZE%20COLLABORATION&fontColor=00D4FF&fontSize=22&fontAlignY=52&animation=fadeIn" width="100%" alt="Connect"/>
 
   <br/><br/>
 
