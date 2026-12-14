@@ -1,142 +1,159 @@
+<!-- ==================== TOP MARQUEE: HELLO WORLD ==================== -->
+<div align="center">
+  <a href="https://github.com/mubilal349">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=24&duration=2200&pause=400&color=00D4FF&background=0D1117&center=true&vCenter=true&width=900&height=48&lines=%E2%9C%A6+HELLO+WORLD+%E2%80%94+WELCOME+TO+MY+DIGITAL+SPACE+%E2%9C%A6;%3CSystem.out.println(%22Hello%2C+World!%22)%3B+%2F%3E;const+status+%3D+%22HELLO+WORLD+%E2%80%A2+OPEN+TO+WORK%22%3B;%F0%9F%8C%8D+%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85+%E2%80%A2+HELLO+WORLD+%E2%80%A2+BONJOUR+%E2%80%A2+HOLA+%F0%9F%8C%8D" alt="Hello World Marquee" />
+  </a>
+</div>
+
+<!-- ==================== 3D HERO BANNER ==================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:0D1117,50:3B2FCC,100:00D4FF&text=Muhammad%20Bilal&fontColor=ffffff&fontSize=56&fontAlignY=42&desc=Full%20Stack%20Developer%20%C2%B7%20AI%20Enthusiast%20%C2%B7%20Software%20Engineer&descAlignY=64&descSize=17&animation=fadeIn" width="100%" alt="Muhammad Bilal"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:090D16,45:3B2FCC,100:00D4FF&text=Muhammad%20Bilal&fontColor=ffffff&fontSize=58&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%97%86%20AI%20Systems%20%E2%97%86%20SaaS%20Architect&descAlignY=60&descSize=18&animation=twinkling" width="100%" alt="Muhammad Bilal 3D Banner"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=00D4FF&center=true&vCenter=true&width=640&lines=Building+scalable+web+applications;Full+Stack+%7C+AI+Integration+%7C+SaaS;Clean+code.+Real+products.+Continuous+growth." alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&width=720&lines=%E2%9A%A1+Architecting+scalable+3D-ready+web+applications;%F0%9F%A4%96+Full+Stack+Engineering+%7C+AI+%26+RAG+Integration+%7C+SaaS;%F0%9F%9A%80+Clean+code.+Production+products.+Continuous+evolution." alt="Typing animation"/>
 
 <br/>
 
 <a href="https://linkedin.com/in/mubilal"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:mubilal349@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://github.com/mubilal349?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/mubilal349?tab=repositories"><img src="https://img.shields.io/badge/Repositories-53%20Public-3B2FCC?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=mubilal349&label=Views&color=3B2FCC&style=flat-square"/>
-<img src="https://img.shields.io/github/followers/mubilal349?label=Followers&style=flat-square&color=00D4FF&labelColor=0D1117"/>
-<img src="https://img.shields.io/github/stars/mubilal349?label=Stars&style=flat-square&color=3B2FCC&labelColor=0D1117"/>
-<img src="https://img.shields.io/badge/Repos-53-00D4FF?style=flat-square&labelColor=0D1117"/>
+<img src="https://komarev.com/ghpvc/?username=mubilal349&label=PROFILE+VIEWS&color=3B2FCC&style=for-the-badge"/>
+<img src="https://img.shields.io/github/followers/mubilal349?label=FOLLOWERS&style=for-the-badge&color=00D4FF&labelColor=0D1117"/>
+<img src="https://img.shields.io/github/stars/mubilal349?label=TOTAL+STARS&style=for-the-badge&color=3B2FCC&labelColor=0D1117"/>
 
 </div>
 
 <br/>
 
-## <img src="https://api.iconify.design/lucide/user.svg?color=%2300D4FF&height=26" height="26" alt="user"/> Profile Overview
-
-<table>
-<tr>
-<td width="46%" valign="top">
-
-### Developer Card
-
-<table>
-<tr><td><img src="https://api.iconify.design/lucide/user.svg?color=%2300D4FF&height=18" height="18" alt="user"/></td><td><b>Name</b></td><td>Muhammad Bilal</td></tr>
-<tr><td><img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%2300D4FF&height=18" height="18" alt="graduation-cap"/></td><td><b>Education</b></td><td>Software Engineering Graduate</td></tr>
-<tr><td><img src="https://api.iconify.design/lucide/briefcase.svg?color=%2300D4FF&height=18" height="18" alt="briefcase"/></td><td><b>Role</b></td><td>Full Stack Developer</td></tr>
-<tr><td><img src="https://api.iconify.design/lucide/bot.svg?color=%2300D4FF&height=18" height="18" alt="bot"/></td><td><b>Focus</b></td><td>AI Integration &amp; SaaS</td></tr>
-<tr><td><img src="https://api.iconify.design/lucide/map-pin.svg?color=%2300D4FF&height=18" height="18" alt="map-pin"/></td><td><b>Location</b></td><td>Pakistan</td></tr>
-<tr><td><img src="https://api.iconify.design/lucide/zap.svg?color=%2300D4FF&height=18" height="18" alt="zap"/></td><td><b>Status</b></td><td>Open to Work</td></tr>
-<tr><td><img src="https://api.iconify.design/lucide/mail.svg?color=%2300D4FF&height=18" height="18" alt="mail"/></td><td><b>Contact</b></td><td><a href="mailto:mubilal349@gmail.com">mubilal349@gmail.com</a></td></tr>
-</table>
-
-**Mission:** Turning ideas into scalable, production-grade products, one clean commit at a time.
-
-</td>
-<td width="54%" valign="top">
-
-### <img src="https://api.iconify.design/lucide/chart-no-axes-column.svg?color=%2300D4FF&height=24" height="24" alt="chart-no-axes-column"/> GitHub Stats
-
-<table>
-<tr><td><img src="https://api.iconify.design/lucide/star.svg?color=%2300D4FF&height=18" height="18" alt="star"/></td><td><b>Total Stars</b></td><td align="right"><code>10</code></td></tr>
-<tr><td><img src="https://api.iconify.design/lucide/trending-up.svg?color=%2300D4FF&height=18" height="18" alt="trending-up"/></td><td><b>Last Year (2026)</b></td><td align="right"><code>412 (76%)</code></td></tr>
-<tr><td><img src="https://api.iconify.design/lucide/book-marked.svg?color=%2300D4FF&height=18" height="18" alt="book-marked"/></td><td><b>Public Repos</b></td><td align="right"><code>53</code></td></tr>
-<tr><td><img src="https://api.iconify.design/lucide/git-pull-request.svg?color=%2300D4FF&height=18" height="18" alt="git-pull-request"/></td><td><b>Pull Requests</b></td><td align="right"><code>00</code></td></tr>
-<tr><td><img src="https://api.iconify.design/lucide/circle-dot.svg?color=%2300D4FF&height=18" height="18" alt="circle-dot"/></td><td><b>Issues Opened</b></td><td align="right"><code>00</code></td></tr>
-<tr><td><img src="https://api.iconify.design/lucide/users.svg?color=%2300D4FF&height=18" height="18" alt="users"/></td><td><b>Followers</b></td><td align="right"><code>02</code></td></tr>
-</table>
-
-### <img src="https://api.iconify.design/lucide/code-xml.svg?color=%2300D4FF&height=24" height="24" alt="code-xml"/> Top Languages
-
-<table>
-<tr><td><img src="https://cdn.simpleicons.org/html5/E34F26" height="20" alt="html5"/></td><td><b>HTML / CSS</b></td><td><code>██████████████████░░</code></td><td align="right"><b>92%</b></td></tr>
-<tr><td><img src="https://cdn.simpleicons.org/javascript/F7DF1E" height="20" alt="javascript"/></td><td><b>JavaScript</b></td><td><code>██████████████████░░</code></td><td align="right"><b>90%</b></td></tr>
-<tr><td><img src="https://cdn.simpleicons.org/typescript/3178C6" height="20" alt="typescript"/></td><td><b>TypeScript</b></td><td><code>█████████████████░░░</code></td><td align="right"><b>85%</b></td></tr>
-</table>
-
-</td>
-</tr>
-</table>
+<!-- ==================== SECTION 1: 3D PROFILE & TELEMETRY ==================== -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=55&color=0:0D1117,50:3B2FCC,100:0D1117&text=%E2%97%88%20DEVELOPER%20IDENTITY%20%26%20TELEMETRY%20%E2%97%88&fontColor=00D4FF&fontSize=20&animation=fadeIn" width="100%" alt="Developer Identity"/>
+</div>
 
 <br/>
 
-## <img src="https://api.iconify.design/lucide/compass.svg?color=%2300D4FF&height=26" height="26" alt="compass"/> What I Do
-
 <table>
 <tr>
-<td width="33%" valign="top" align="center">
+<td width="48%" valign="top">
 
-<img src="https://api.iconify.design/lucide/palette.svg?color=%2300D4FF&height=40" height="40" alt="palette"/>
+### <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="26"/> Developer Blueprint
 
-### Frontend
-Responsive, accessible interfaces with React, Next.js, TypeScript and Tailwind CSS.
+| Attribute | Details |
+| :--- | :--- |
+| <img src="https://api.iconify.design/lucide/user.svg?color=%2300D4FF&height=16" height="16"/> **Identity** | **Muhammad Bilal** |
+| <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%2300D4FF&height=16" height="16"/> **Degree** | Software Engineering Graduate |
+| <img src="https://api.iconify.design/lucide/cpu.svg?color=%2300D4FF&height=16" height="16"/> **Role** | Full Stack Developer |
+| <img src="https://api.iconify.design/lucide/bot.svg?color=%2300D4FF&height=16" height="16"/> **Core Focus** | AI Integration, RAG & SaaS |
+| <img src="https://api.iconify.design/lucide/map-pin.svg?color=%2300D4FF&height=16" height="16"/> **Base** | Pakistan (UTC+5) |
+| <img src="https://api.iconify.design/lucide/radio.svg?color=%2300D4FF&height=16" height="16"/> **Availability** | `🟢 OPEN TO WORK` |
+| <img src="https://api.iconify.design/lucide/mail.svg?color=%2300D4FF&height=16" height="16"/> **Direct Mail** | [mubilal349@gmail.com](mailto:mubilal349@gmail.com) |
 
-</td>
-<td width="33%" valign="top" align="center">
-
-<img src="https://api.iconify.design/lucide/server.svg?color=%2300D4FF&height=40" height="40" alt="server"/>
-
-### Backend
-Secure REST APIs and data layers using Node.js, Express, Prisma and PostgreSQL.
-
-</td>
-<td width="33%" valign="top" align="center">
-
-<img src="https://api.iconify.design/lucide/brain-circuit.svg?color=%2300D4FF&height=40" height="40" alt="brain-circuit"/>
-
-### AI &amp; Cloud
-LLM-powered features with OpenAI, containerized with Docker and deployed to the cloud.
+> **Mission Statement:** Turning complex ideas into scalable, production-grade software — one clean commit at a time.
 
 </td>
-</tr>
-</table>
+<td width="52%" valign="top">
 
-<br/>
-
-## <img src="https://api.iconify.design/lucide/wrench.svg?color=%2300D4FF&height=26" height="26" alt="wrench"/> Tech Stack
+### <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="26"/> Live GitHub Metrics
 
 <div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=mubilal349&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=3B2FCC&text_color=E6EDF3&ring_color=00D4FF" width="100%" alt="GitHub Stats"/>
+  <br/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mubilal349&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=E6EDF3" width="100%" alt="Top Languages"/>
+</div>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,vite,nodejs,express,prisma,postgres,mongodb,redis,docker,githubactions,vercel,netlify,py,git,github,vscode,figma,postman,npm&perline=9" alt="Tech stack"/>
+</td>
+</tr>
+</table>
 
+<br/>
+
+<!-- ==================== SECTION 2: 3D ARCHITECTURE PILLARS ==================== -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=55&color=0:0D1117,50:3B2FCC,100:0D1117&text=%E2%97%88%20ENGINEERING%20PILLARS%20%E2%97%88&fontColor=00D4FF&fontSize=20&animation=fadeIn" width="100%" alt="Engineering Pillars"/>
 </div>
 
 <br/>
 
-## <img src="https://api.iconify.design/lucide/rocket.svg?color=%2300D4FF&height=26" height="26" alt="rocket"/> Featured Projects
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+
+<img src="https://api.iconify.design/lucide/layers.svg?color=%2300D4FF&height=44" height="44" alt="Frontend"/>
+
+### **01 // Frontend**
+Interactive, responsive, and accessible UI architectures built with **React**, **Next.js**, **TypeScript**, and **Tailwind CSS**.
+
+`SSR` • `Animations` • `Design Systems`
+
+</td>
+<td width="33%" valign="top" align="center">
+
+<img src="https://api.iconify.design/lucide/server.svg?color=%2300D4FF&height=44" height="44" alt="Backend"/>
+
+### **02 // Backend**
+High-throughput REST APIs, microservices, and resilient data layers engineered with **Node.js**, **Express**, **Prisma**, and **PostgreSQL**.
+
+`REST` • `Auth` • `Microservices`
+
+</td>
+<td width="33%" valign="top" align="center">
+
+<img src="https://api.iconify.design/lucide/brain-circuit.svg?color=%2300D4FF&height=44" height="44" alt="AI & Cloud"/>
+
+### **03 // AI & Cloud**
+Intelligent LLM & RAG pipelines powered by **OpenAI**, containerized with **Docker**, and automated via **CI/CD**.
+
+`RAG` • `Docker` • `Cloud Native`
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- ==================== SECTION 3: 3D TECH ARSENAL ==================== -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=55&color=0:0D1117,50:3B2FCC,100:0D1117&text=%E2%97%88%20TECH%20STACK%20ARSENAL%20%E2%97%88&fontColor=00D4FF&fontSize=20&animation=fadeIn" width="100%" alt="Tech Stack"/>
+  <br/><br/>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,vite,nodejs,express,prisma,postgres,mongodb,redis,docker,githubactions,vercel,netlify,py,git,github,vscode,figma,postman,npm&perline=9" alt="Tech Stack Icons"/>
+  </a>
+</div>
+
+<br/>
+
+<!-- ==================== SECTION 4: FEATURED 3D PROJECT SHOWCASE ==================== -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=55&color=0:0D1117,50:3B2FCC,100:0D1117&text=%E2%97%88%20FEATURED%20PRODUCTION%20BUILDS%20%E2%97%88&fontColor=00D4FF&fontSize=20&animation=fadeIn" width="100%" alt="Featured Projects"/>
+</div>
+
+<br/>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### <img src="https://api.iconify.design/lucide/bot.svg?color=%2300D4FF&height=24" height="24" alt="bot"/> SupportAI
-*AI-powered customer support SaaS with document chat, authentication, analytics and a modern dashboard.*
+### <img src="https://api.iconify.design/lucide/bot.svg?color=%2300D4FF&height=22" height="22"/> `01` SupportAI
+> *AI-powered customer support SaaS featuring RAG document chat, multi-tenant auth, and real-time analytics.*
 
 <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
 <img src="https://img.shields.io/badge/Express-404D59?style=flat-square&logo=express&logoColor=white"/>
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
 <img src="https://img.shields.io/badge/RAG-008080?style=flat-square&logo=databricks&logoColor=white"/>
-<img src="https://img.shields.io/badge/Custom%20AI-FF6F00?style=flat-square&logo=ai&logoColor=white"/>
 
+`Document Chat` `Vector Search` `SaaS Analytics` `Custom AI`
 
-
-**[View on GitHub](https://github.com/mubilal349?tab=repositories)**
+🔗 **[Explore Repository →](https://github.com/mubilal349?tab=repositories)**
 
 </td>
 <td width="50%" valign="top">
 
-### <img src="https://api.iconify.design/lucide/truck.svg?color=%2300D4FF&height=24" height="24" alt="truck"/> FleetFlow
-*Fleet and logistics management platform for tracking vehicles, drivers, trips and maintenance.*
+### <img src="https://api.iconify.design/lucide/truck.svg?color=%2300D4FF&height=22" height="22"/> `02` FleetFlow
+> *Enterprise fleet & logistics platform for live vehicle telemetry, driver dispatch, and maintenance tracking.*
 
 <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
@@ -144,47 +161,41 @@ LLM-powered features with OpenAI, containerized with Docker and deployed to the 
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
 <img src="https://img.shields.io/badge/Microservices-2496ED?style=flat-square&logo=docker&logoColor=white"/>
 
+`Vehicle Tracking` `Driver Management` `Trip Scheduling` `Analytics`
 
-
-`Vehicle Tracking` `Driver Management` `Trip Scheduling` `Analytics Dashboard`
-
-**[View on GitHub](https://github.com/mubilal349?tab=repositories)**
+🔗 **[Explore Repository →](https://github.com/mubilal349?tab=repositories)**
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### <img src="https://api.iconify.design/lucide/briefcase.svg?color=%2300D4FF&height=24" height="24" alt="briefcase"/> HireHub
-*Job portal connecting recruiters and candidates with listings, applications and hiring pipelines.*
+### <img src="https://api.iconify.design/lucide/briefcase.svg?color=%2300D4FF&height=22" height="22"/> `03` HireHub
+> *Modern recruitment ecosystem connecting recruiters and candidates with end-to-end hiring pipelines.*
 
 <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
 <img src="https://img.shields.io/badge/Express-404D59?style=flat-square&logo=express&logoColor=white"/>
 <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white"/>
 
+`Role-Based Auth` `Job Board` `Applicant Tracking` `Recruiter Portal`
 
-`Authentication` `Job Listings` `Applications` `Recruiter Dashboard`
-
-**[View on GitHub](https://github.com/mubilal349?tab=repositories)**
+🔗 **[Explore Repository →](https://github.com/mubilal349?tab=repositories)**
 
 </td>
 <td width="50%" valign="top">
 
-### <img src="https://api.iconify.design/lucide/message-circle.svg?color=%2300D4FF&height=24" height="24" alt="message-circle"/> Connectly
-*Real-time social and messaging platform with chat, profiles and live notifications.*
+### <img src="https://api.iconify.design/lucide/message-circle.svg?color=%2300D4FF&height=22" height="22"/> `04` Connectly
+> *Low-latency social & messaging platform with instant WebSocket chat, profiles, and live notifications.*
 
 <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
 <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white"/>
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
 
+`Real-time Chat` `User Profiles` `Push Notifications` `Responsive UI`
 
-
-
-`Real-time Chat` `User Profiles` `Notifications` `Responsive Design`
-
-**[View on GitHub](https://github.com/mubilal349?tab=repositories)**
+🔗 **[Explore Repository →](https://github.com/mubilal349?tab=repositories)**
 
 </td>
 </tr>
@@ -192,44 +203,55 @@ LLM-powered features with OpenAI, containerized with Docker and deployed to the 
 
 <br/>
 
-
-## <img src="https://api.iconify.design/lucide/activity.svg?color=%2300D4FF&height=26" height="26" alt="activity"/> Activity &amp; Contributions
-
+<!-- ==================== SECTION 5: 3D CONTRIBUTION GRAPH & STREAK ==================== -->
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=55&color=0:0D1117,50:3B2FCC,100:0D1117&text=%E2%97%88%203D%20CONTRIBUTION%20MATRIX%20%26%20STREAK%20%E2%97%88&fontColor=00D4FF&fontSize=20&animation=fadeIn" width="100%" alt="3D Contributions"/>
+  <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=mubilal349&theme=tokyonight&hide_border=true&background=0D1117&ring=00D4FF&fire=3B2FCC&currStreakLabel=00D4FF" alt="Streak"/>
+  <!-- Animated Activity Pulse Graph -->
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mubilal349&bg_color=0D1117&color=00D4FF&line=3B2FCC&point=00D4FF&area=true&hide_border=true" width="100%" alt="Contribution Graph"/>
 
+  <br/>
 
-
+  <!-- Streak Stats -->
+  <img src="https://streak-stats.demolab.com?user=mubilal349&theme=tokyonight&hide_border=true&background=0D1117&ring=00D4FF&fire=3B2FCC&currStreakLabel=00D4FF" alt="GitHub Streak"/>
 </div>
 
 <br/>
 
-## <img src="https://api.iconify.design/lucide/target.svg?color=%2300D4FF&height=26" height="26" alt="target"/> 2026 Roadmap
-
-<table>
-<tr><td><img src="https://api.iconify.design/lucide/rocket.svg?color=%2300D4FF&height=20" height="20" alt="rocket"/></td><td><b>Master Full Stack Development</b></td><td>Next.js, TypeScript, system design</td></tr>
-<tr><td><img src="https://api.iconify.design/lucide/cloud.svg?color=%2300D4FF&height=20" height="20" alt="cloud"/></td><td><b>Learn Cloud Deployment</b></td><td>Docker, CI/CD, scalable hosting</td></tr>
-<tr><td><img src="https://api.iconify.design/lucide/hammer.svg?color=%2300D4FF&height=20" height="20" alt="hammer"/></td><td><b>Build a Production-Level SaaS</b></td><td>Auth, billing, analytics, AI features</td></tr>
-<tr><td><img src="https://api.iconify.design/lucide/globe.svg?color=%2300D4FF&height=20" height="20" alt="globe"/></td><td><b>Contribute to Open Source</b></td><td>Meaningful pull requests and collaboration</td></tr>
-</table>
+<!-- ==================== SECTION 6: 2026 ENGINEERING ROADMAP ==================== -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=55&color=0:0D1117,50:3B2FCC,100:0D1117&text=%E2%97%88%202026%20ENGINEERING%20ROADMAP%20%E2%97%88&fontColor=00D4FF&fontSize=20&animation=fadeIn" width="100%" alt="2026 Roadmap"/>
+</div>
 
 <br/>
 
-## <img src="https://api.iconify.design/lucide/handshake.svg?color=%2300D4FF&height=26" height="26" alt="handshake"/> Let's Work Together
+| Milestone | Objective | Key Technologies | Status |
+| :--- | :--- | :--- | :---: |
+| <img src="https://api.iconify.design/lucide/rocket.svg?color=%2300D4FF&height=18" height="18"/> **Full Stack Mastery** | Architecting distributed, high-scale web apps | Next.js, TypeScript, System Design | `🔄 In Progress` |
+| <img src="https://api.iconify.design/lucide/cloud.svg?color=%2300D4FF&height=18" height="18"/> **Cloud & DevOps** | Zero-downtime container orchestration & pipelines | Docker, GitHub Actions, Cloud Hosting | `🔄 In Progress` |
+| <img src="https://api.iconify.design/lucide/hammer.svg?color=%2300D4FF&height=18" height="18"/> **Production AI SaaS** | End-to-end commercial product with billing & RAG | Stripe, OpenAI, Vector DBs, Analytics | `🚀 Building` |
+| <img src="https://api.iconify.design/lucide/globe.svg?color=%2300D4FF&height=18" height="18"/> **Open Source Impact** | Meaningful PRs & developer tooling contributions | TypeScript, React, Node Ecosystem | `🎯 Active` |
 
+<br/>
+
+<!-- ==================== SECTION 7: CONNECT & FOOTER ==================== -->
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=55&color=0:0D1117,50:3B2FCC,100:0D1117&text=%E2%97%88%20INITIALIZE%20COLLABORATION%20%E2%97%88&fontColor=00D4FF&fontSize=20&animation=fadeIn" width="100%" alt="Connect"/>
 
-I'm open to full-time roles, freelance projects and collaborations.
-If you have an idea worth building, let's talk.
+  <br/><br/>
 
-<a href="mailto:mubilal349@gmail.com"><img src="https://img.shields.io/badge/Email-mubilal349%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://linkedin.com/in/mubilall"><img src="https://img.shields.io/badge/LinkedIn-mubilal-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  **Open to full-time roles, freelance builds, and high-impact engineering collaborations.**<br/>
+  *Have an idea worth shipping? Let's engineer it together.*
 
-<br/><br/>
+  <br/>
 
- *"First, solve the problem. Then, write the code."* — John Johnson
+  <a href="mailto:mubilal349@gmail.com"><img src="https://img.shields.io/badge/Email-mubilal349%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://linkedin.com/in/mubilal"><img src="https://img.shields.io/badge/LinkedIn-mubilal-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:3B2FCC,100:00D4FF&section=footer" width="100%" alt="Footer"/>
+  <br/><br/>
 
+  > *"First, solve the problem. Then, write the code."* — **John Johnson**
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:090D16,50:3B2FCC,100:00D4FF&section=footer&animation=twinkling" width="100%" alt="Footer"/>
 </div>
