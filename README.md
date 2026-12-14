@@ -263,8 +263,8 @@ Intelligent LLM & RAG pipelines powered by **OpenAI**, containerized with **Dock
   <br/>
 
   <a href="#top">
-    <img src="https://img.shields.io/badge/%E2%AC%86%EF%B8%8F%20BACK%20TO%20TOP-0D1117?style=for-the-badge&logo=github&logoColor=00D4FF&color=3B2FCC" alt="Back to Top"/>
-  </a>
+  <img src="https://img.shields.io/badge/%E2%96%B2%20BACK%20TO%20TOP-3B2FCC?style=for-the-badge&logo=github&logoColor=00D4FF&labelColor=0D1117" alt="Back to Top"/>
+</a>
 
   <br/><br/>
 
