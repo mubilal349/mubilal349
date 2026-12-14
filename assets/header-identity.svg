@@ -1,0 +1,32 @@
+<svg width="900" height="60" viewBox="0 0 900 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="50%" stop-color="#1E1B4B" />
+      <stop offset="100%" stop-color="#0D1117" />
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="30%" stop-color="#3B2FCC" />
+      <stop offset="50%" stop-color="#00D4FF" />
+      <stop offset="70%" stop-color="#3B2FCC" />
+      <stop offset="100%" stop-color="#0D1117" />
+    </linearGradient>
+  </defs>
+  
+  <rect x="4" y="6" width="892" height="48" rx="10" fill="#3B2FCC" opacity="0.35" />
+  
+  <rect x="2" y="2" width="892" height="48" rx="10" fill="url(#bg)" stroke="url(#borderGrad)" stroke-width="2" />
+  
+  <circle cx="36" cy="26" r="5" fill="#00D4FF">
+    <animate attributeName="opacity" values="1;0.2;1" dur="2s" repeatCount="indefinite" />
+  </circle>
+  
+  <circle cx="860" cy="26" r="5" fill="#00D4FF">
+    <animate attributeName="opacity" values="1;0.2;1" dur="2s" repeatCount="indefinite" />
+  </circle>
+  
+  <text x="448" y="32" fill="#00D4FF" font-family="Segoe UI, Ubuntu, sans-serif" font-size="18" font-weight="800" letter-spacing="4" text-anchor="middle">
+    DEVELOPER IDENTITY &amp; TELEMETRY
+  </text>
+</svg>
