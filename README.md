@@ -112,43 +112,54 @@ LLM-powered features with OpenAI, containerized with Docker and deployed to the 
 
 <br/>
 
-## <img src="https://api.iconify.design/lucide/rocket.svg?color=%2300D4FF&height=26" height="26" alt="rocket"/> Featured Projects
+## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+\<table> \<tr> \<td width="50%" valign="top">
 
-### <img src="https://api.iconify.design/lucide/bot.svg?color=%2300D4FF&height=24" height="24" alt="bot"/> AI Customer Support Platform
-*AI-powered SaaS with document chat, authentication, analytics and a modern dashboard.*
+### 🤖 SupportAI – AI Customer Support Platform
 
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express-404D59?style=flat-square&logo=express&logoColor=white"/>
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
+*AI-powered customer support SaaS with document-based chat, authentication, analytics, and a modern dashboard.*
 
-**[View on GitHub](https://github.com/mubilal349?tab=repositories)**
+`Next.js` `TypeScript` `Express.js` `Prisma` `PostgreSQL` `OpenAI` `Docker` `Redis`
 
-</td>
-<td width="50%" valign="top">
+[**View on GitHub**](https://github.com/mubilal349?tab=repositories)
 
-### <img src="https://api.iconify.design/lucide/shopping-cart.svg?color=%2300D4FF&height=24" height="24" alt="shopping-cart"/> Islampur Bazaar
-*Modern e-commerce platform with a complete shopping experience.*
+\</td> \<td width="50%" valign="top">
 
-`Authentication` `Admin Dashboard` `Shopping Cart` `Wishlist` `Product Management` `Categories` `Responsive Design`
+### 🚚 FleetFlow – Fleet Management System
 
-<br/>
+*Full-stack fleet management platform designed to streamline vehicle operations, driver management, trip tracking, and fleet activities.*
 
-**[View on GitHub](https://github.com/mubilal349?tab=repositories)**
+`React` `Node.js` `Express.js` `MongoDB` `REST API` `Tailwind CSS`
 
-</td>
-</tr>
-</table>
+[**View on GitHub**](https://github.com/mubilal349?tab=repositories)
 
-<br/>
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
+
+### 💼 HireHub – Job Portal Platform
+
+*Full-stack recruitment platform connecting candidates and recruiters with job listings, applications, company profiles, and dedicated dashboards.*
+
+`React` `Vite` `Tailwind CSS` `Supabase` `PostgreSQL` `Authentication`
+
+[**View on GitHub**](https://github.com/mubilal349/HireHub)
+
+\</td> \<td width="50%" valign="top">
+
+### 🌐 Connectly – Social Media Platform
+
+*Full-stack social networking application featuring posts, stories, real-time messaging, user profiles, follow requests, notifications, and privacy controls.*
+
+`React` `Node.js` `Express.js` `MongoDB` `Socket.IO` `Cloudinary` `JWT` `Tailwind CSS`
+
+[**View on GitHub**](https://github.com/mubilal349/CodeAlpha_Connectly_Project01)
+
+\</td>
+\</tr>
+\</table>
+
+\<br/>
+
 
 ## <img src="https://api.iconify.design/lucide/activity.svg?color=%2300D4FF&height=26" height="26" alt="activity"/> Activity &amp; Contributions
 
