@@ -1,3 +1,5 @@
+<a id="top"></a>
+
 <!-- ==================== TOP MARQUEE: HELLO WORLD ==================== -->
 <div align="center">
   <a href="https://github.com/mubilal349">
@@ -213,7 +215,7 @@ Intelligent LLM & RAG pipelines powered by **OpenAI**, containerized with **Dock
 
   <br/><br/>
 
-  <!-- Clean Contribution Pulse SVG (fixed raw URL without markdown brackets) -->
+  <!-- Clean Contribution Pulse SVG -->
   <img src="https://raw.githubusercontent.com/mubilal349/mubilal349/main/assets/contribution-pulse.svg" width="100%" alt="Contribution Graph"/>
 
   <br/><br/>
@@ -257,6 +259,14 @@ Intelligent LLM & RAG pipelines powered by **OpenAI**, containerized with **Dock
   <br/><br/>
 
   > *"First, solve the problem. Then, write the code."* — **John Johnson**
+
+  <br/>
+
+  <a href="#top">
+    <img src="https://img.shields.io/badge/%E2%AC%86%EF%B8%8F%20BACK%20TO%20TOP-0D1117?style=for-the-badge&logo=github&logoColor=00D4FF&color=3B2FCC" alt="Back to Top"/>
+  </a>
+
+  <br/><br/>
 
   <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:090D16,50:3B2FCC,100:00D4FF&section=footer&animation=twinkling" width="100%" alt="Footer"/>
 </div>
