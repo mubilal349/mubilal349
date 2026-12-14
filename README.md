@@ -48,7 +48,7 @@
 
 <table>
 <tr><td><img src="https://api.iconify.design/lucide/star.svg?color=%2300D4FF&height=18" height="18" alt="star"/></td><td><b>Total Stars</b></td><td align="right"><code>10</code></td></tr>
-<tr><td><img src="https://api.iconify.design/lucide/git-commit-horizontal.svg?color=%2300D4FF&height=18" height="18" alt="git-commit-horizontal"/></td><td><b>Total Commits</b></td><td align="right"><code>541</code></td></tr>
+<tr><td><img src="https://api.iconify.design/lucide/trending-up.svg?color=%2300D4FF&height=18" height="18" alt="trending-up"/></td><td><b>Last Year (2025)</b></td><td align="right"><code>412 (76%)</code></td></tr>
 <tr><td><img src="https://api.iconify.design/lucide/book-marked.svg?color=%2300D4FF&height=18" height="18" alt="book-marked"/></td><td><b>Public Repos</b></td><td align="right"><code>53</code></td></tr>
 <tr><td><img src="https://api.iconify.design/lucide/git-pull-request.svg?color=%2300D4FF&height=18" height="18" alt="git-pull-request"/></td><td><b>Pull Requests</b></td><td align="right"><code>00</code></td></tr>
 <tr><td><img src="https://api.iconify.design/lucide/circle-dot.svg?color=%2300D4FF&height=18" height="18" alt="circle-dot"/></td><td><b>Issues Opened</b></td><td align="right"><code>00</code></td></tr>
