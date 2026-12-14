@@ -208,6 +208,11 @@ Intelligent LLM & RAG pipelines powered by **OpenAI**, containerized with **Dock
   <img src="https://capsule-render.vercel.app/api?type=rect&height=55&color=0:0D1117,50:3B2FCC,100:0D1117&text=%E2%97%88%203D%20CONTRIBUTION%20MATRIX%20%26%20STREAK%20%E2%97%88&fontColor=00D4FF&fontSize=20&animation=fadeIn" width="100%" alt="3D Contributions"/>
   <br/><br/>
 
+  <!-- 3D Isometric Contribution Cube -->
+  <img src="https://raw.githubusercontent.com/mubilal349/mubilal349/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Isometric Contributions"/>
+
+  <br/>
+
   <!-- Animated Activity Pulse Graph -->
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=mubilal349&bg_color=0D1117&color=00D4FF&line=3B2FCC&point=00D4FF&area=true&hide_border=true" width="100%" alt="Contribution Graph"/>
 
